@@ -10,7 +10,7 @@
 
 💼 Working as a Software Engineer, blending practical development with innovative AI/ML research. 
 
-📫 You can reach me at java.features@gmail.com
+📫 You can reach me at nltechprime@gmail.com
 
 
 <!--
